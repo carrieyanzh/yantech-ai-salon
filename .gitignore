@@ -30,8 +30,14 @@ yarn-debug.log*
 yarn-error.log*
 .pnpm-debug.log*
 
+<<<<<<< HEAD
 # env files (can opt-in for committing if needed)
 .env*
+=======
+# local env files
+.env*.local
+.env
+>>>>>>> 8c65b5e690bee74148c3363f0db7b229b7e45344
 
 # vercel
 .vercel
@@ -40,8 +46,16 @@ yarn-error.log*
 *.tsbuildinfo
 next-env.d.ts
 
+<<<<<<< HEAD
 node_modules
 .next
 out
 .env
 .env.local
+=======
+# cache
+.cache
+.eslintcache
+.turbo
+.swc
+>>>>>>> 8c65b5e690bee74148c3363f0db7b229b7e45344
