@@ -1,0 +1,609 @@
+.page {
+  min-height: 100vh;
+  padding: 32px 20px;
+  background: #e8ddca;
+  color: #29251f;
+}
+
+.bookingPanel {
+  max-width: 1100px;
+  min-height: 900px;
+  margin: 0 auto;
+  background: #faf6ee;
+  border-radius: 30px;
+  overflow: hidden;
+  box-shadow: 0 20px 60px rgba(45, 36, 25, 0.12);
+  padding-bottom: 100px;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 26px 40px;
+  background: #f2eadc;
+  border-bottom: 1px solid #e7dcc9;
+}
+
+.header h1 {
+  margin: 0;
+  font-family: Georgia, serif;
+  font-size: 32px;
+  font-weight: 500;
+}
+
+.header p {
+  margin: 5px 0 0;
+  color: #777066;
+  font-size: 14px;
+}
+
+.closeButton {
+  width: 46px;
+  height: 46px;
+  border: none;
+  border-radius: 50%;
+  background: white;
+  font-size: 25px;
+  cursor: pointer;
+}
+
+.progress {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  padding: 22px 40px;
+}
+
+.progressStep {
+  min-width: 0;
+}
+
+.progressLine {
+  height: 4px;
+  background: #dfd2ba;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+
+.activeStep .progressLine {
+  background: #29251f;
+}
+
+.stepLabel {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #777066;
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.stepLabel span {
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #e9dfcc;
+  font-size: 12px;
+}
+
+.activeStep .stepLabel {
+  color: #29251f;
+  font-weight: 600;
+}
+
+.activeStep .stepLabel span {
+  background: #29251f;
+  color: white;
+}
+
+.salonCard {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin: 0 40px 18px;
+  padding: 15px 20px;
+  border: 1px solid #e3d4bb;
+  border-radius: 18px;
+  background: white;
+}
+
+.salonIcon {
+  display: grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background: #29251f;
+  color: white;
+  font-size: 23px;
+}
+
+.salonInfo {
+  flex: 1;
+  min-width: 0;
+}
+
+.salonInfo small {
+  display: block;
+  color: #8c8376;
+  font-size: 11px;
+  letter-spacing: 1px;
+}
+
+.salonInfo strong {
+  display: inline-block;
+  margin-top: 3px;
+  font-size: 15px;
+}
+
+.salonInfo p {
+  display: inline;
+  margin-left: 6px;
+  color: #777066;
+  font-size: 12px;
+}
+
+.outlineButton {
+  padding: 12px 18px;
+  border: 1px solid #d9c9ad;
+  border-radius: 30px;
+  background: white;
+  color: #29251f;
+  cursor: pointer;
+}
+
+.aiBox {
+  margin: 0 40px 18px;
+  padding: 18px 20px;
+  border-radius: 19px;
+  background: #efe3cc;
+}
+
+.aiTitle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.aiTitle > span {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #29251f;
+  color: white;
+}
+
+.aiTitle strong {
+  font-size: 15px;
+}
+
+.aiTitle small {
+  padding: 4px 9px;
+  border-radius: 20px;
+  background: #29251f;
+  color: white;
+  font-size: 10px;
+}
+
+.aiBox > p {
+  margin: 12px 0;
+  color: #776d60;
+  font-size: 13px;
+}
+
+.aiInputRow {
+  display: flex;
+  gap: 12px;
+}
+
+.aiInputRow input {
+  flex: 1;
+  min-width: 0;
+  padding: 13px 16px;
+  border: 1px solid #d8c6a8;
+  border-radius: 13px;
+  background: white;
+  font-size: 14px;
+  outline: none;
+}
+
+.aiInputRow button {
+  padding: 0 20px;
+  border: none;
+  border-radius: 13px;
+  background: #29251f;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.aiMessage {
+  margin-bottom: 0 !important;
+  font-size: 12px !important;
+}
+
+.filterRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin: 20px 40px 12px;
+}
+
+.categories {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+}
+
+.categories button {
+  padding: 11px 17px;
+  border: 1px solid #d9c9ad;
+  border-radius: 30px;
+  background: white;
+  color: #514b43;
+  cursor: pointer;
+}
+
+.categories button:hover {
+  border-color: #29251f;
+}
+
+.categories .activeCategory {
+  background: #29251f;
+  color: white;
+  border-color: #29251f;
+}
+
+.searchInput {
+  width: 210px;
+  padding: 12px 15px;
+  border: 1px solid #d9c9ad;
+  border-radius: 30px;
+  background: white;
+  outline: none;
+}
+
+.helperRow {
+  display: flex;
+  justify-content: space-between;
+  gap: 10px;
+  margin: 0 40px 20px;
+  color: #83796c;
+  font-size: 12px;
+}
+
+.helperRow span:last-child {
+  color: #92612f;
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+.serviceList {
+  display: flex;
+  flex-direction: column;
+  gap: 9px;
+  margin: 0 40px;
+}
+
+.serviceCard {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 105px 105px 55px;
+  align-items: center;
+  gap: 12px;
+  padding: 14px 16px;
+  border: 1px solid #e5d7c0;
+  border-radius: 17px;
+  background: #faf6ee;
+  transition: border-color 0.2s, background 0.2s;
+}
+
+.selectedCard {
+  border: 2px solid #29251f;
+  background: white;
+  padding: 13px 15px;
+}
+
+.serviceMain {
+  display: flex;
+  align-items: center;
+  gap: 13px;
+  min-width: 0;
+  cursor: pointer;
+}
+
+.serviceMain input {
+  width: 21px;
+  height: 21px;
+  flex-shrink: 0;
+  accent-color: #29251f;
+  cursor: pointer;
+}
+
+.serviceName {
+  min-width: 0;
+}
+
+.serviceName strong {
+  font-size: 15px;
+}
+
+.serviceName p {
+  margin: 4px 0 0;
+  color: #81776a;
+  font-size: 12px;
+}
+
+.suggested {
+  display: inline-block;
+  margin-left: 8px;
+  padding: 4px 8px;
+  border-radius: 20px;
+  background: #efe3cc;
+  font-size: 10px;
+}
+
+.duration {
+  color: #83796c;
+  font-size: 12px;
+  white-space: nowrap;
+}
+
+.price {
+  font-size: 13px;
+  white-space: nowrap;
+}
+
+.detailsButton {
+  border: none;
+  background: transparent;
+  color: #94602d;
+  text-decoration: underline;
+  cursor: pointer;
+  font-size: 12px;
+}
+
+.serviceDetails {
+  grid-column: 1 / -1;
+  padding: 12px 10px 0 35px;
+  margin: 0;
+  border-top: 1px solid #eee3d2;
+  color: #776d60;
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.emptyMessage {
+  padding: 30px;
+  text-align: center;
+  color: #81776a;
+}
+
+.bottomBar {
+  position: sticky;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 18px 40px;
+  background: #29251f;
+  color: white;
+  z-index: 10;
+}
+
+.summary {
+  min-width: 0;
+}
+
+.summary strong {
+  display: block;
+  font-size: 13px;
+}
+
+.summary p {
+  margin: 5px 0 0;
+  color: #d2c8b9;
+  font-size: 12px;
+}
+
+.bottomBar > button {
+  flex-shrink: 0;
+  padding: 15px 24px;
+  border: none;
+  border-radius: 30px;
+  background: #f6f0e5;
+  color: #29251f;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.bottomBar > button:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* Tablet */
+@media (max-width: 850px) {
+  .page {
+    padding: 15px;
+  }
+
+  .header,
+  .progress {
+    padding-left: 22px;
+    padding-right: 22px;
+  }
+
+  .salonCard,
+  .aiBox {
+    margin-left: 22px;
+    margin-right: 22px;
+  }
+
+  .filterRow {
+    margin-left: 22px;
+    margin-right: 22px;
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .searchInput {
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .helperRow,
+  .serviceList {
+    margin-left: 22px;
+    margin-right: 22px;
+  }
+
+  .serviceCard {
+    grid-template-columns: minmax(0, 1fr) 90px 90px;
+  }
+
+  .detailsButton {
+    grid-column: 1 / -1;
+    justify-self: start;
+  }
+
+  .bottomBar {
+    padding: 16px 22px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 550px) {
+  .page {
+    padding: 0;
+  }
+
+  .bookingPanel {
+    border-radius: 0;
+  }
+
+  .header h1 {
+    font-size: 25px;
+  }
+
+  .header {
+    padding: 20px;
+  }
+
+  .progress {
+    gap: 6px;
+    padding: 18px 15px;
+  }
+
+  .stepLabel {
+    gap: 5px;
+    font-size: 10px;
+  }
+
+  .stepLabel span {
+    width: 20px;
+    height: 20px;
+    flex-shrink: 0;
+  }
+
+  .salonCard {
+    margin: 0 15px 15px;
+    padding: 12px;
+  }
+
+  .salonInfo p {
+    display: block;
+    margin: 4px 0 0;
+    line-height: 1.4;
+  }
+
+  .outlineButton {
+    padding: 9px;
+    font-size: 11px;
+  }
+
+  .aiBox {
+    margin: 0 15px 15px;
+    padding: 15px;
+  }
+
+  .aiInputRow {
+    flex-direction: column;
+  }
+
+  .aiInputRow button {
+    padding: 13px;
+  }
+
+  .filterRow {
+    margin: 15px;
+  }
+
+  .categories {
+    gap: 6px;
+  }
+
+  .categories button {
+    padding: 9px 12px;
+    font-size: 12px;
+  }
+
+  .helperRow {
+    margin: 0 15px 15px;
+    flex-direction: column;
+  }
+
+  .serviceList {
+    margin: 0 15px;
+  }
+
+  .serviceCard {
+    grid-template-columns: minmax(0, 1fr) auto;
+    gap: 10px;
+    padding: 13px;
+  }
+
+  .serviceMain {
+    grid-column: 1 / -1;
+  }
+
+  .duration {
+    grid-column: 1;
+    font-size: 11px;
+  }
+
+  .price {
+    grid-column: 2;
+    text-align: right;
+  }
+
+  .detailsButton {
+    grid-column: 1 / -1;
+    justify-self: start;
+  }
+
+  .bottomBar {
+    padding: 14px 15px;
+    gap: 10px;
+  }
+
+  .summary strong {
+    font-size: 11px;
+  }
+
+  .summary p {
+    font-size: 10px;
+  }
+
+  .bottomBar > button {
+    padding: 13px 14px;
+    font-size: 11px;
+  }
+}

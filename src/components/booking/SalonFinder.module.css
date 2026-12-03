@@ -1,0 +1,529 @@
+.page {
+  background: #faf7f0;
+  color: #29251f;
+  min-height: 100vh;
+  padding: 70px 4.5% 60px;
+}
+
+.finderSection {
+  max-width: 1440px;
+  margin: 0 auto;
+}
+
+.heading {
+  text-align: center;
+  margin-bottom: 32px;
+}
+
+.eyebrow {
+  display: block;
+  color: #ad895c;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  margin-bottom: 12px;
+}
+
+.heading h1 {
+  font-family: Georgia, serif;
+  font-size: clamp(32px, 4vw, 46px);
+  font-weight: 400;
+  margin: 0 0 10px;
+}
+
+.heading p {
+  color: #79736b;
+  font-size: 14px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+.finderGrid {
+  display: grid;
+  grid-template-columns: 1.08fr 0.92fr;
+  gap: 20px;
+  align-items: stretch;
+}
+
+.salonColumn {
+  min-width: 0;
+}
+
+.searchRow {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.searchBox {
+  flex: 1;
+  min-width: 0;
+  height: 43px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 14px;
+  border: 1px solid #e4d9c7;
+  border-radius: 30px;
+  background: white;
+}
+
+.searchBox span {
+  color: #8d877e;
+  font-size: 21px;
+}
+
+.searchBox input {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #29251f;
+  font-size: 13px;
+}
+
+.locationButton,
+.filterButton,
+.secondaryButton {
+  border: 1px solid #e1d5c2;
+  background: #fff;
+  color: #39342e;
+  border-radius: 30px;
+  padding: 11px 17px;
+  font-size: 12px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: 0.2s ease;
+  white-space: nowrap;
+}
+
+.locationButton {
+  background: #faf7f0;
+}
+
+.locationButton:hover,
+.filterButton:hover,
+.secondaryButton:hover {
+  border-color: #29251f;
+  background: #f2eadc;
+}
+
+.locationMessage {
+  color: #806644;
+  font-size: 12px;
+  margin: 8px 0;
+}
+
+.filters {
+  display: flex;
+  gap: 8px;
+  margin: 9px 0 12px;
+}
+
+.filterButton {
+  padding: 10px 18px;
+}
+
+.activeFilter,
+.primaryButton {
+  border: 1px solid #29251f;
+  background: #29251f;
+  color: #fff;
+  border-radius: 30px;
+  padding: 11px 19px;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s ease;
+  white-space: nowrap;
+}
+
+.activeFilter:hover,
+.primaryButton:hover {
+  background: #51473d;
+  border-color: #51473d;
+}
+
+.resultCount {
+  font-size: 12px;
+  color: #898176;
+  margin: 10px 0;
+}
+
+.salonList {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.salonCard,
+.selectedCard {
+  border: 1px solid #e9decc;
+  border-radius: 19px;
+  padding: 17px;
+  cursor: pointer;
+  transition: 0.2s ease;
+  background: #faf7f0;
+}
+
+.salonCard:hover {
+  border-color: #9e8b72;
+  background: #fff;
+}
+
+.selectedCard {
+  border: 2px solid #51483e;
+  background: #fff;
+  padding: 16px;
+}
+
+.cardHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-bottom: 9px;
+}
+
+.salonTitle {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.salonTitle h2 {
+  font-family: Georgia, serif;
+  font-size: 19px;
+  font-weight: 400;
+  margin: 0;
+}
+
+.number,
+.selectedNumber {
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #e9deca;
+  color: #776a56;
+  font-size: 12px;
+  font-weight: 700;
+  flex-shrink: 0;
+}
+
+.selectedNumber {
+  background: #29251f;
+  color: white;
+}
+
+.openBadge {
+  background: #e7efdf;
+  color: #62734e;
+  border-radius: 20px;
+  padding: 5px 10px;
+  font-size: 10px;
+  white-space: nowrap;
+}
+
+.salonInfo {
+  padding-left: 34px;
+}
+
+.salonInfo p {
+  color: #716a60;
+  font-size: 12px;
+  line-height: 1.5;
+  margin: 3px 0;
+}
+
+.cardActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 13px 0 0 34px;
+}
+
+.cardActions button {
+  padding: 10px 15px;
+}
+
+.cardFooter {
+  display: flex;
+  justify-content: flex-end;
+  color: #8b8377;
+  font-size: 11px;
+  margin-top: 5px;
+}
+
+.mapPanel {
+  min-height: 440px;
+  position: relative;
+  border-radius: 23px;
+  overflow: hidden;
+  background-color: #eaddc8;
+  background-image:
+    linear-gradient(rgba(160, 140, 110, 0.08) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(160, 140, 110, 0.08) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.mapGrid {
+  position: absolute;
+  inset: 0;
+}
+
+.marker,
+.activeMarker {
+  position: absolute;
+  transform: translate(-50%, -50%);
+  width: 32px;
+  height: 32px;
+  border: 2px solid #51483e;
+  background: white;
+  color: #29251f;
+  border-radius: 50%;
+  font-weight: 700;
+  font-size: 12px;
+  cursor: pointer;
+  z-index: 1;
+}
+
+.marker:hover {
+  transform: translate(-50%, -50%) scale(1.15);
+}
+
+.activeMarker {
+  width: 39px;
+  height: 39px;
+  border: 5px solid #bdb19d;
+  background: #29251f;
+  color: white;
+  box-shadow: 0 0 0 3px rgba(41, 37, 31, 0.12);
+}
+
+.mapCaption {
+  position: absolute;
+  bottom: 13px;
+  left: 13px;
+  background: rgba(255, 255, 255, 0.85);
+  padding: 9px 13px;
+  border-radius: 20px;
+  color: #777065;
+  font-size: 11px;
+}
+
+.emptyState {
+  padding: 30px;
+  text-align: center;
+  color: #898176;
+  background: white;
+  border: 1px solid #e9decc;
+  border-radius: 15px;
+  font-size: 14px;
+}
+
+.selectedSummary {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 20px;
+  padding: 20px 23px;
+  margin-top: 25px;
+  border: 1px solid #e9decc;
+  background: #fff;
+  border-radius: 18px;
+}
+
+.selectedSummary .eyebrow {
+  margin-bottom: 5px;
+}
+
+.selectedSummary h2 {
+  font-family: Georgia, serif;
+  font-weight: 400;
+  font-size: 20px;
+  margin: 0 0 5px;
+}
+
+.selectedSummary p {
+  color: #777065;
+  font-size: 12px;
+  margin: 0;
+}
+
+/* Enquiry form */
+
+.enquirySection {
+  max-width: 1440px;
+  margin: 24px auto 0;
+  padding: 27px;
+  background: #fff;
+  border: 1px solid #e9decc;
+  border-radius: 20px;
+}
+
+.enquirySection h2 {
+  font-family: Georgia, serif;
+  font-size: 24px;
+  font-weight: 400;
+  margin: 0 0 7px;
+}
+
+.enquirySection > p {
+  color: #827a70;
+  font-size: 12px;
+  margin-bottom: 18px;
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+}
+
+.enquirySection label {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #514a40;
+}
+
+.enquirySection input,
+.enquirySection select,
+.enquirySection textarea {
+  width: 100%;
+  min-width: 0;
+  padding: 12px;
+  border: 1px solid #e3d7c5;
+  border-radius: 10px;
+  background: #faf7f0;
+  color: #29251f;
+  font-family: inherit;
+  font-size: 12px;
+  outline: none;
+}
+
+.enquirySection input:focus,
+.enquirySection select:focus,
+.enquirySection textarea:focus {
+  border-color: #927753;
+  background: #fff;
+}
+
+.messageLabel {
+  margin-top: 14px;
+}
+
+.enquirySection textarea {
+  resize: vertical;
+}
+
+.formActions {
+  display: flex;
+  gap: 10px;
+  margin-top: 12px;
+}
+
+.successMessage {
+  padding: 18px;
+  background: #eaf0e3;
+  color: #4c6341;
+  border-radius: 12px;
+  font-size: 14px;
+}
+
+/* Responsive */
+
+@media (max-width: 850px) {
+  .page {
+    padding: 45px 5% 40px;
+  }
+
+  .finderGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .mapPanel {
+    min-height: 340px;
+    grid-row: 1;
+  }
+
+  .formGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 550px) {
+  .page {
+    padding: 35px 16px;
+  }
+
+  .heading h1 {
+    font-size: 33px;
+  }
+
+  .searchRow {
+    flex-direction: column;
+  }
+
+  .searchBox {
+    min-height: 45px;
+  }
+
+  .locationButton {
+    min-height: 42px;
+  }
+
+  .filters {
+    flex-wrap: wrap;
+  }
+
+  .cardHeader {
+    align-items: flex-start;
+  }
+
+  .salonTitle h2 {
+    font-size: 16px;
+  }
+
+  .openBadge {
+    font-size: 9px;
+  }
+
+  .salonInfo {
+    padding-left: 0;
+  }
+
+  .cardActions {
+    margin-left: 0;
+  }
+
+  .cardActions button {
+    flex: 1;
+  }
+
+  .mapPanel {
+    min-height: 280px;
+  }
+
+  .selectedSummary {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .enquirySection {
+    padding: 20px 16px;
+  }
+
+  .formActions {
+    flex-direction: column;
+  }
+
+  .formActions button {
+    width: 100%;
+  }
+}

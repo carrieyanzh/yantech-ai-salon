@@ -1,0 +1,536 @@
+
+.page {
+  min-height: 100vh;
+  padding: 30px 20px;
+  background: #e8ddca;
+  color: #29251f;
+}
+
+.bookingPanel {
+  max-width: 1100px;
+  margin: auto;
+  padding-bottom: 0;
+  overflow: hidden;
+  border-radius: 30px;
+  background: #faf6ee;
+  box-shadow: 0 20px 60px rgba(45, 36, 25, .12);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 40px;
+  background: #f2eadc;
+  border-bottom: 1px solid #e5d9c6;
+}
+
+.header h1 {
+  margin: 0;
+  font-family: Georgia, serif;
+  font-size: 32px;
+  font-weight: 500;
+}
+
+.header p {
+  margin: 6px 0 0;
+  color: #81776a;
+  font-size: 14px;
+}
+
+.closeButton {
+  width: 46px;
+  height: 46px;
+  border: none;
+  border-radius: 50%;
+  background: white;
+  font-size: 25px;
+  cursor: pointer;
+}
+
+.progress {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  padding: 22px 40px;
+}
+
+.progressLine {
+  height: 4px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+  background: #dfd2ba;
+}
+
+.activeStep .progressLine,
+.completedStep .progressLine {
+  background: #29251f;
+}
+
+.stepLabel {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  color: #81776a;
+  font-size: 13px;
+}
+
+.stepLabel span {
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  flex-shrink: 0;
+  border-radius: 50%;
+  background: #e9dfcc;
+}
+
+.activeStep .stepLabel {
+  color: #29251f;
+  font-weight: 600;
+}
+
+.activeStep .stepLabel span {
+  background: #29251f;
+  color: white;
+}
+
+.completedStep .stepLabel span {
+  background: #344333;
+  color: white;
+}
+
+.aiBox {
+  margin: 0 40px 20px;
+  padding: 18px 20px;
+  border-radius: 18px;
+  background: #efe3cc;
+}
+
+.aiHeader,
+.aiTitle {
+  display: flex;
+  align-items: center;
+}
+
+.aiHeader {
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.aiTitle {
+  gap: 10px;
+}
+
+.aiTitle > span {
+  display: grid;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  background: #29251f;
+  color: white;
+}
+
+.aiTitle small {
+  padding: 4px 9px;
+  border-radius: 20px;
+  background: #29251f;
+  color: white;
+}
+
+.optional {
+  color: #81776a;
+  font-size: 11px;
+}
+
+.aiInputRow {
+  display: flex;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.aiInputRow input {
+  flex: 1;
+  min-width: 0;
+  padding: 13px 16px;
+  border: 1px solid #d5c3a5;
+  border-radius: 13px;
+  outline: none;
+  background: white;
+  color: #29251f;
+  font-size: 14px;
+}
+
+.aiInputRow button,
+.continueButton {
+  padding: 13px 22px;
+  border: none;
+  border-radius: 14px;
+  background: #29251f;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.aiMessage {
+  margin: 10px 0 0;
+  color: #5d654c;
+  font-size: 12px;
+}
+
+.serviceSummary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  margin: 0 40px 25px;
+  padding: 15px 20px;
+  border: 1px solid #e4d5be;
+  border-radius: 17px;
+  background: white;
+}
+
+.serviceSummary small {
+  display: block;
+  margin-bottom: 5px;
+  color: #81776a;
+  font-size: 11px;
+  letter-spacing: .5px;
+}
+
+.serviceSummary strong {
+  font-size: 15px;
+}
+
+.serviceSummary p {
+  margin: 4px 0 0;
+  color: #81776a;
+  font-size: 12px;
+}
+
+.serviceSummary button,
+.backButton {
+  padding: 12px 18px;
+  border: 1px solid #d8c6a8;
+  border-radius: 30px;
+  background: white;
+  color: #29251f;
+  cursor: pointer;
+  white-space: nowrap;
+}
+
+.section {
+  margin: 0 40px 25px;
+}
+
+.sectionLabel {
+  margin-bottom: 13px;
+  color: #81776a;
+  font-size: 12px;
+  letter-spacing: .5px;
+}
+
+.stylistGrid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+}
+
+.stylistCard,
+.selectedStylist {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 7px;
+  min-height: 75px;
+  padding: 15px;
+  border: 1px solid #e2d3bb;
+  border-radius: 16px;
+  background: transparent;
+  color: #29251f;
+  text-align: left;
+  cursor: pointer;
+}
+
+.stylistCard strong,
+.selectedStylist strong {
+  font-size: 14px;
+}
+
+.stylistCard > span:not(.check),
+.selectedStylist > span:not(.check) {
+  color: #81776a;
+  font-size: 12px;
+}
+
+.selectedStylist {
+  border: 2px solid #29251f;
+  padding: 14px;
+  background: white;
+}
+
+.check {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  color: #344333;
+  font-weight: bold;
+}
+
+.dateGrid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 10px;
+}
+
+.dateCard,
+.selectedDate {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 5px;
+  min-height: 83px;
+  padding: 12px 5px;
+  border: 1px solid #d9c9ad;
+  border-radius: 15px;
+  background: white;
+  color: #29251f;
+  cursor: pointer;
+}
+
+.dateCard span,
+.selectedDate span {
+  font-size: 12px;
+}
+
+.dateCard strong,
+.selectedDate strong {
+  font-size: 19px;
+}
+
+.dateCard small,
+.selectedDate small {
+  color: #81776a;
+  font-size: 11px;
+}
+
+.selectedDate {
+  border-color: #29251f;
+  background: #29251f;
+  color: white;
+}
+
+.selectedDate small {
+  color: #ddd2c2;
+}
+
+.timeGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.timeCard,
+.selectedTime {
+  min-width: 90px;
+  padding: 12px 15px;
+  border: 1px solid #d9c9ad;
+  border-radius: 30px;
+  background: white;
+  color: #29251f;
+  cursor: pointer;
+}
+
+.selectedTime {
+  border-color: #29251f;
+  background: #29251f;
+  color: white;
+}
+
+.holdNotice {
+  margin-top: 16px;
+  color: #81776a;
+  font-size: 12px;
+  text-align: center;
+}
+
+.bottomBar {
+  position: sticky;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 15px;
+  padding: 18px 40px;
+  background: #f2eadc;
+  border-top: 1px solid #e5d9c6;
+}
+
+.priceSummary {
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  text-align: center;
+}
+
+.priceSummary strong {
+  font-size: 14px;
+}
+
+.priceSummary span {
+  color: #81776a;
+  font-size: 11px;
+}
+
+.backButton {
+  padding: 14px 25px;
+}
+
+.continueButton {
+  min-width: 220px;
+  border-radius: 30px;
+  padding: 15px 22px;
+}
+
+/* Tablet */
+@media (max-width: 850px) {
+  .header,
+  .progress,
+  .bottomBar {
+    padding-left: 22px;
+    padding-right: 22px;
+  }
+
+  .aiBox,
+  .serviceSummary,
+  .section {
+    margin-left: 22px;
+    margin-right: 22px;
+  }
+
+  .stylistGrid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* Mobile */
+@media (max-width: 550px) {
+  .page {
+    padding: 0;
+  }
+
+  .bookingPanel {
+    border-radius: 0;
+  }
+
+  .header {
+    padding: 20px 15px;
+  }
+
+  .header h1 {
+    font-size: 25px;
+  }
+
+  .progress {
+    gap: 5px;
+    padding: 18px 12px;
+  }
+
+  .stepLabel {
+    gap: 4px;
+    font-size: 9px;
+  }
+
+  .stepLabel span {
+    width: 19px;
+    height: 19px;
+  }
+
+  .aiBox,
+  .serviceSummary {
+    margin-left: 15px;
+    margin-right: 15px;
+  }
+
+  .aiHeader {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .aiInputRow {
+    flex-direction: column;
+  }
+
+  .aiInputRow button {
+    padding: 13px;
+  }
+
+  .serviceSummary {
+    align-items: flex-start;
+    flex-direction: column;
+  }
+
+  .section {
+    margin-left: 15px;
+    margin-right: 15px;
+  }
+
+  .stylistGrid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 8px;
+  }
+
+  .stylistCard,
+  .selectedStylist {
+    padding: 12px;
+  }
+
+  .dateGrid {
+    gap: 5px;
+  }
+
+  .dateCard,
+  .selectedDate {
+    min-height: 70px;
+    padding: 9px 2px;
+  }
+
+  .dateCard strong,
+  .selectedDate strong {
+    font-size: 16px;
+  }
+
+  .timeGrid {
+    gap: 8px;
+  }
+
+  .timeCard,
+  .selectedTime {
+    min-width: 0;
+    flex: 1 1 28%;
+    padding: 11px 7px;
+    font-size: 12px;
+  }
+
+  .bottomBar {
+    padding: 13px 12px;
+    gap: 8px;
+  }
+
+  .priceSummary {
+    display: none;
+  }
+
+  .backButton {
+    padding: 13px 16px;
+  }
+
+  .continueButton {
+    flex: 1;
+    min-width: 0;
+    padding: 14px 10px;
+    font-size: 12px;
+  }
+}

@@ -132,7 +132,8 @@ export default function Home() {
           <a href="#ai-consultant" className={styles.aiButton}>
             ✦ AI Hair Consultant
           </a>
-          <a href="#locations" className={styles.darkButton}>
+
+          <a href="/booking" className={styles.darkButton}>
             Book an appointment
           </a>
         </div>
@@ -189,9 +190,6 @@ export default function Home() {
         </div>
       </section>
 
-    
-
-
       {/* SERVICES */}
       <section className={styles.section} id="services">
         <div className={styles.sectionHeading}>
@@ -222,7 +220,10 @@ export default function Home() {
                   <a href="#locations" className={styles.textLink}>
                     View details
                   </a>
-                  <a href="#booking" className={styles.darkButton}>
+                  <a
+                    href={`/booking?service=${encodeURIComponent(service.name)}`}
+                    className={styles.darkButton}
+                  >
                     Book this service
                   </a>
                 </div>
@@ -342,7 +343,6 @@ export default function Home() {
             first visit includes a free 15-minute consultation.
           </p>
         </div>
-
         <div className={styles.locationLayout}>
           <div className={styles.locationList}>
             <input
@@ -368,9 +368,13 @@ export default function Home() {
                     {location.phone} · Daily {location.hours}
                   </p>
                   <div className={styles.locationActions}>
-                    <a href="#contact" className={styles.darkButton}>
+                    <a
+                      href="/booking?salon=orchard"
+                      className={styles.darkButton}
+                    >
                       Book here
                     </a>
+
                     <a href="#contact" className={styles.outlineButton}>
                       Get directions
                     </a>
@@ -387,7 +391,6 @@ export default function Home() {
               </article>
             ))}
           </div>
-
           <div className={styles.mapPlaceholder}>
             <span className={`${styles.mapPin} ${styles.pinOne}`}>1</span>
             <span className={`${styles.mapPin} ${styles.pinTwo}`}>2</span>
@@ -416,17 +419,14 @@ export default function Home() {
               ))}
             </select>
           </label>
-
           <label>
             Your name
             <input placeholder="e.g. Maya Lim" required />
           </label>
-
           <label>
             Email or WhatsApp
             <input placeholder="maya@example.com" required />
           </label>
-
           <label className={styles.fullWidth}>
             Your message
             <textarea
@@ -435,7 +435,6 @@ export default function Home() {
               required
             />
           </label>
-
           <div className={styles.formActions}>
             <button type="submit" className={styles.darkButton}>
               Send message
